@@ -13,6 +13,9 @@ https://people.eecs.berkeley.edu/~sinclair/cs294/n2.pdf
 ## Programs (due Thursday) ()
 Syntax and Semantics
 
+[Chapter](syntax semantics.pdf "ALT TEXT")
+
+
 Interpreter
 
 Program Transformations
